@@ -1,4 +1,3 @@
-#REVERSE LINKED LIST
 # Definition for singly-linked list.
 # class ListNode(object):
 #     def __init__(self, val=0, next=None):
@@ -18,3 +17,6 @@ class Solution(object):
             prev=curr
             curr=front
         return prev
+
+        #TC=O(n)
+        #SC=O(1)
