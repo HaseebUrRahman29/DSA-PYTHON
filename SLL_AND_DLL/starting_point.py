@@ -1,4 +1,3 @@
-# HEAD OF CYCLE
 # Definition for singly-linked list.
 # class ListNode(object):
 #     def __init__(self, x):
@@ -17,9 +16,11 @@ class Solution(object):
             slow=slow.next
             fast=fast.next.next
             if slow==fast:
-                first=head
-                while slow!=first:
+                slow=head
+                while slow!=fast:
                     slow=slow.next
-                    first=first.next
-                return first
+                    fast=fast.next
+                return slow
         return None
+        # TC=O(n)
+        # SC=O(1)
